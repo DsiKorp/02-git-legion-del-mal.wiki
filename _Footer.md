@@ -1,1 +1,1 @@
-Custom footer para mi Wiki
+2026 DsiKorp
