@@ -240,3 +240,5 @@ Tu `git config user.email` no coincide con tu identidad registrada. Arréglalo a
 ---
 
 _Mantenedor: Lex Luthor · Última actualización: 2026-09-19_
+
+Ir aquí para [el contacto](https://github.com/DsiKorp/02-git-legion-del-mal/wiki/About)
